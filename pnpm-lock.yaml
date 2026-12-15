@@ -44,7 +44,7 @@ importers:
       '@canvas-sync/engine':
         specifier: workspace:*
         version: link:../../packages/engine
-      '@chndn004/ui':
+      '@chandan-labs/ui':
         specifier: ^0.1.0
         version: 0.1.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       lucide-react:
@@ -170,11 +170,11 @@ packages:
     resolution: {integrity: sha512-mE7CnaDw8d6YZeACu9N6OVAI/XJ0G4QmWGBfQ0jC+1UOvZheAwPeygLhDZ1sCce9lR4q/NuCfa4r6Jqs86Mgcg==}
     engines: {node: '>=6.9.0'}
 
-  '@chndn004/tokens@0.1.0':
-    resolution: {integrity: sha512-g9XoSmXhfzQYLG8JI8LIEMN+H3+8WPM/1H1gh9QTeV1xbO5v3Bu34HDtdUwX8P1uTSR5fGpIaS9Wx6btK7XkRA==}
+  '@chandan-labs/tokens@0.1.0':
+    resolution: {integrity: sha512-nyXg5ZNTGYV+fcYD656InLpvXR4jkzHaTJ7Zb2pkwDONb+Jj+mBb5cX79CH3ci1s2sj+zgV1wIHbOtREZA6UKw==}
 
-  '@chndn004/ui@0.1.0':
-    resolution: {integrity: sha512-ZAuwkY5RcBosH0TSah4g5qUvbqvXNRUs8AkfiCq2bxiB+QKYLfFcSkV8rdUkaF4Rkl5pLvuCijWJnK49FLwVow==}
+  '@chandan-labs/ui@0.1.0':
+    resolution: {integrity: sha512-v8bJfmi/+2tZYwdnMUe+UzTuTjoWJcb6iX1EFjh24GZyhhQIizdaC9TIES5ARbTzqxIQiLNQ91okko5mX5EyJw==}
     peerDependencies:
       react: '>=18'
       react-dom: '>=18'
@@ -2575,11 +2575,11 @@ snapshots:
       '@babel/helper-string-parser': 7.29.17
       '@babel/helper-validator-identifier': 7.29.17
 
-  '@chndn004/tokens@0.1.0': {}
+  '@chandan-labs/tokens@0.1.0': {}
 
-  '@chndn004/ui@0.1.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@chandan-labs/ui@0.1.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@chndn004/tokens': 0.1.0
+      '@chandan-labs/tokens': 0.1.0
       '@radix-ui/react-dialog': 1.3.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)

@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://github.com/chndn004/canvas-sync/actions/workflows/ci.yml"><img src="https://github.com/chndn004/canvas-sync/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license"/></a>
-  <a href="https://github.com/chndn004/ui"><img src="https://img.shields.io/badge/UI-%40chndn004%2Fui-4f46e5" alt="Built with @chndn004/ui"/></a>
+  <a href="https://github.com/chndn004/ui"><img src="https://img.shields.io/badge/UI-%40chndn004%2Fui-4f46e5" alt="Built with @chandan-labs/ui"/></a>
 </p>
 
 ---
@@ -37,7 +37,7 @@ Tools: select, pan, rectangle, ellipse, arrow and freehand pen, in six colors.
 ```mermaid
 flowchart LR
   subgraph browser["Browser (each user)"]
-    UI["React UI<br/>@chndn004/ui"] --> ED["Editor<br/>tools · camera · input"]
+    UI["React UI<br/>@chandan-labs/ui"] --> ED["Editor<br/>tools · camera · input"]
     ED --> R["Canvas 2D renderer"]
     ED <--> S["BoardStore<br/>Yjs document"]
     S <--> IDB[("IndexedDB<br/>offline copy")]

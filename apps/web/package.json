@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@canvas-sync/engine": "workspace:*",
-    "@chndn004/ui": "^0.1.0",
+    "@chandan-labs/ui": "^0.1.0",
     "lucide-react": "^1.91.0",
     "partyserver": "^0.5.10",
     "react": "^19.3.1",

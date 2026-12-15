@@ -5,6 +5,6 @@ allowBuilds:
   esbuild: true
   workerd: true
   sharp: false
+# pnpm rejects packages published less than a day ago; our own scope is exempt.
 minimumReleaseAgeExclude:
-  - '@chndn004/tokens@0.1.0'
-  - '@chndn004/ui@0.1.0'
+  - '@chandan-labs/*'

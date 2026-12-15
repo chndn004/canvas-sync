@@ -6,7 +6,7 @@ import {
   type Theme,
   type ToolId,
 } from '@canvas-sync/engine';
-import { Button } from '@chndn004/ui';
+import { Button } from '@chandan-labs/ui';
 import {
   ArrowUpRight,
   Circle,

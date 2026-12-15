@@ -9,7 +9,7 @@ import {
   DialogTitle,
   DialogTrigger,
   TextField,
-} from '@chndn004/ui';
+} from '@chandan-labs/ui';
 import { Check, Copy, Keyboard, Share2 } from 'lucide-react';
 import { useState } from 'react';
 import type { ConnectionStatus } from './hooks.js';
