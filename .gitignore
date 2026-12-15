@@ -1,0 +1,11 @@
+node_modules
+dist
+storybook-static
+coverage
+.turbo
+*.log
+.DS_Store
+.wrangler
+.dev.vars
+worker-configuration.d.ts
+.cloudflare
