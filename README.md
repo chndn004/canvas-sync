@@ -91,8 +91,9 @@ The app and sync server deploy together as one Worker:
 pnpm deploy       # runs `cf deploy`
 ```
 
-The GitHub Actions deploy workflow runs on every push to `main` once the `CLOUDFLARE_API_TOKEN` and
-`CLOUDFLARE_ACCOUNT_ID` repository secrets are set. Without them, it's skipped.
+The GitHub Actions deploy workflow builds once and validates the build with a dry run on every
+pull request (no credentials needed). On pushes to `main` it deploys that same build, once the
+`CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repository secrets are set.
 
 ## Testing approach
 
